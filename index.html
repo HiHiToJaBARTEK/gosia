@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dla Gosi ❤️</title>
+
+<style>
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+.container{
+  padding:30px;
+  max-width:900px;
+  margin:auto;
+}
+
+h1{
+  font-size:40px;
+}
+
+.cake{
+  font-size:90px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.cake:hover{
+  transform:scale(1.2);
+}
+
+#counter{
+  font-size:22px;
+  margin-top:10px;
+}
+
+/* koperta */
+
+.envelope{
+  display:none;
+  font-size:80px;
+  cursor:pointer;
+  margin-top:30px;
+}
+
+/* list */
+
+#letter{
+  display:none;
+  margin-top:20px;
+  background:rgba(255,255,255,0.15);
+  padding:20px;
+  border-radius:10px;
+  font-size:20px;
+  line-height:1.6;
+}
+
+/* galeria */
+
+.gallery{
+  display:none;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+  margin-top:30px;
+}
+
+.gallery img{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.15);
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* duże zdjęcie */
+
+#photoViewer{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+}
+
+#photoViewer img{
+  max-width:90%;
+  max-height:90%;
+}
+
+/* serduszka */
+
+.heart{
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  animation:fall linear;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh);
+  }
+}
+
+/* fajerwerki */
+
+.firework{
+  position:fixed;
+  font-size:35px;
+  animation:boom 1s forwards;
+}
+
+@keyframes boom{
+  0%{transform:scale(0);}
+  100%{transform:scale(2);opacity:0;}
+}
+
+/* róże */
+
+.rose{
+  position:fixed;
+  top:-10px;
+  font-size:24px;
+  animation:fall linear;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Wszystkiego Najlepszego 🎉</h1>
+<h2>Kochana <b>Gosia</b> ❤️</h2>
+
+<p>Dziś kończysz <b>18 lat</b> 🎂</p>
+
+<div id="counter"></div>
+
+<div class="cake" onclick="cake()">🎂</div>
+<p>Kliknij tort</p>
+
+<div class="envelope" id="envelope" onclick="openLetter()">✉️</div>
+
+<div id="letter">
+
+<h2>💌 List dla Ciebie</h2>
+
+<p>
+❤️  
+Moja Najdroższa,
+Dziś obchodzisz swoje 18. urodziny, a ja nie mogę przestać myśleć o tym, jak bardzo zmieniłaś moje życie od października 2024 roku, kiedy się poznaliśmy. Każdy dzień z Tobą jest pełen małych cudów, które sprawiają, że czuję się szczęśliwy i kochany.
+
+Kocham Twój uśmiech, który potrafi rozświetlić nawet najbardziej pochmurny dzień, i Twój śmiech, który brzmi jak najpiękniejsza melodia. Pamiętam, jak pierwszy raz śmiałaś się ze mnie, kiedy przypadkowo przewróciłem kubek z kawą – wtedy wiedziałem, że chcę spędzać z Tobą każdą chwilę. Kocham Twoje oczy pełne ciepła, w których zawsze odnajduję spokój, i Twoją wrażliwość, dzięki której widzisz to, czego inni nie dostrzegają.
+
+Kocham w Tobie Twój optymizm – sposób, w jaki potrafisz znaleźć światło nawet w trudnych sytuacjach. Kocham Twój charakter, który jest tak niepowtarzalny i sprawia, że każdy dzień przy Tobie jest wyjątkowy. Twój entuzjazm, gdy opowiadasz o swoich marzeniach, inspiruje mnie do działania, a Twój talent do rozśmieszania mnie w chwilach smutku sprawia, że świat staje się lżejszy.
+
+Pamiętam nasz pierwszy spacer po parku, kiedy trzymałem Cię za rękę i czułem, że chcę zawsze być przy Tobie. Kocham Twój sposób rozumienia mnie bez słów, który sprawia, że czuję się bezpieczny, i Twoją cierpliwość, kiedy próbuję być lepszą wersją siebie. Kocham Twój styl bycia, który jest zawsze wyjątkowy, i Twoją kreatywność, dzięki której każde nasze wspólne chwile stają się niezwykłe.
+
+Kocham Twój urok osobisty, który przyciąga ludzi, i Twoją zdolność słuchania, dzięki której zawsze wiem, że mogę się Tobą podzielić wszystkim. Kocham Twoją delikatność w gestach i sposób, w jaki patrzysz na świat z ciekawością. Kocham Twój śmiech przy drobnych żartach, Twój talent do okazywania troski innym, Twój głos, który uspokaja mnie w trudnych chwilach, i Twój sposób wyrażania uczuć bez słów.
+
+Kocham Twój optymizm w obliczu przeszkód, Twój sposób dbania o swoje pasje, Twój talent do wybaczania, Twój humor w trudnych chwilach, Twój sposób przytulania, który sprawia, że cały świat znika, i Twój entuzjazm do wspólnych przygód, który sprawia, że każdy moment z Tobą jest niezapomniany.
+
+Kocham Twój talent do tworzenia wyjątkowych wspomnień, Twój sposób wspierania mnie w marzeniach, Twój spokój w trudnych chwilach, Twój entuzjazm do życia, Twój talent do motywowania mnie, Twój śmiech, który zostaje w mojej pamięci, Twój sposób patrzenia na świat z nadzieją, Twój urok w codziennych gestach, Twój talent do inspirowania mnie każdego dnia, Twój sposób dzielenia się radością, Twój uśmiech w małych codziennych chwilach, Twój entuzjazm w każdym działaniu, Twój talent do robienia ludzi szczęśliwymi, Twój śmiech przy wspólnych żartach, Twój sposób wyrażania emocji w naturalny sposób, Twój optymizm, który dodaje mi siły, Twój talent do wprowadzania radości w każdą chwilę, Twój sposób celebrowania małych przyjemności, Twój spokój, który daje mi poczucie bezpieczeństwa, Twój entuzjazm, który mnie porywa, Twój talent do okazywania miłości drobnymi gestami, Twój śmiech, który sprawia, że wszystko staje się lżejsze, Twój sposób patrzenia na życie z wdzięcznością, Twój talent do czynienia świata piękniejszym, Twój urok, który sprawia, że jestem szczęśliwy każdego dnia, i wreszcie, Ty sama – Gosiu, całkowicie wyjątkowa i niepowtarzalna.
+
+W dniu Twoich 18. urodzin chcę Ci powiedzieć jedno: Kocham Cię za wszystko, czym jesteś, za wszystkie małe chwile, które razem tworzymy, za Twój uśmiech, Twój głos, Twój charakter, Twój śmiech i Twój sposób patrzenia na świat. Kocham Cię bardziej, niż kiedykolwiek potrafiłbym to opisać słowami, i chcę dzielić z Tobą każdą chwilę życia, teraz i na zawsze.
+Kocham Cię ❤️
+</p>
+
+</div>
+
+<div class="gallery" id="gallery">
+
+
+<img src="IMG_0003.jpg" onclick="showPhoto(this)">
+<img src="IMG_0507.jpg" onclick="showPhoto(this)">
+<img src="IMG_1299.jpg" onclick="showPhoto(this)">
+<img src="IMG_1300.jpg" onclick="showPhoto(this)">
+<img src="IMG_1924.jpg" onclick="showPhoto(this)">
+<img src="IMG_1925.jpg" onclick="showPhoto(this)">
+<img src="IMG_1926.jpg" onclick="showPhoto(this)">
+<img src="IMG_1943.jpg" onclick="showPhoto(this)">
+<img src="IMG_1945.jpg" onclick="showPhoto(this)">
+<img src="IMG_1946.jpg" onclick="showPhoto(this)">
+<img src="IMG_1947.jpg" onclick="showPhoto(this)">
+
+</div>
+
+</div>
+
+<div id="photoViewer" onclick="closePhoto()">
+<img id="bigPhoto">
+</div>
+
+<script>
+
+/* tort */
+
+function cake(){
+
+  document.getElementById("envelope").style.display="block";
+  fireworks();
+}
+
+/* koperta */
+
+function openLetter(){
+  document.getElementById("letter").style.display="block";
+  document.getElementById("gallery").style.display="flex";
+  roses();
+}
+
+/* licznik czasu */
+
+function relationship(){
+  let start=new Date("2024-11-23");
+  setInterval(()=>{
+    let now=new Date();
+    let diff=now-start;
+    let days=Math.floor(diff/(1000*60*60*24));
+    let hours=Math.floor(diff/(1000*60*60)%24);
+    let minutes=Math.floor(diff/(1000*60)%60);
+    let seconds=Math.floor(diff/1000%60);
+
+    document.getElementById("counter").innerHTML =
+    "Jesteśmy razem ❤️ "+days+" dni "+hours+" godzin "+minutes+" minut "+seconds+" sekund";
+
+  },1000);
+}
+
+relationship();
+
+/* serduszka */
+
+function hearts(){
+  let heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(Math.random()*3+2)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),5000);
+}
+
+setInterval(hearts,300);
+
+/* róże */
+
+function roses(){
+  setInterval(()=>{
+    let rose=document.createElement("div");
+    rose.classList.add("rose");
+    rose.innerHTML="🌹";
+    rose.style.left=Math.random()*100+"vw";
+    rose.style.animationDuration="4s";
+    document.body.appendChild(rose);
+    setTimeout(()=>rose.remove(),4000);
+  },400);
+}
+
+/* fajerwerki */
+
+function fireworks(){
+  for(let i=0;i<20;i++){
+    let fw=document.createElement("div");
+    fw.classList.add("firework");
+    fw.innerHTML="🎆";
+    fw.style.left=Math.random()*100+"vw";
+    fw.style.top=Math.random()*100+"vh";
+    document.body.appendChild(fw);
+    setTimeout(()=>fw.remove(),1000);
+  }
+}
+
+/* duże zdjęcie */
+
+function showPhoto(img){
+  document.getElementById("photoViewer").style.display="flex";
+  document.getElementById("bigPhoto").src=img.src;
+}
+
+function closePhoto(){
+  document.getElementById("photoViewer").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
